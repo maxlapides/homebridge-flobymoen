@@ -1,11 +1,11 @@
 {
   "name": "homebridge-flobymoen",
   "displayName": "Homebridge Flo by Moen",
-  "version": "1.0.21",
+  "version": "1.0.23-maxlapides.0",
   "description": "A Homebridge plugin for the Flo by Moen system",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
